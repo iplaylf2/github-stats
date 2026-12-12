@@ -134,31 +134,31 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #3178c6; 
-  width: 36.723%;
+  width: 36.704%;
 " class="progress-item"></span><span style="
   background-color: #3572A5; 
-  width: 17.138%;
+  width: 17.183%;
 " class="progress-item"></span><span style="
   background-color: #7355dd; 
-  width: 15.486%;
+  width: 15.478%;
 " class="progress-item"></span><span style="
   background-color: #ec915c; 
-  width: 11.525%;
+  width: 11.519%;
 " class="progress-item"></span><span style="
   background-color: #355570; 
-  width: 9.836%;
+  width: 9.831%;
 " class="progress-item"></span><span style="
   background-color: #f1e05a; 
-  width: 3.218%;
+  width: 3.216%;
 " class="progress-item"></span><span style="
   background-color: #663399; 
-  width: 2.441%;
+  width: 2.439%;
 " class="progress-item"></span><span style="
   background-color: #f34b7d; 
-  width: 1.091%;
+  width: 1.090%;
 " class="progress-item"></span><span style="
   background-color: #dea584; 
-  width: 0.839%;
+  width: 0.838%;
 " class="progress-item"></span><span style="
   background-color: #4E9906; 
   width: 0.411%;
@@ -212,7 +212,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">TypeScript</span>
-  <span class="percent">36.72%</span>
+  <span class="percent">36.70%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -228,7 +228,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Python</span>
-  <span class="percent">17.14%</span>
+  <span class="percent">17.18%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
@@ -244,7 +244,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">C#</span>
-  <span class="percent">15.49%</span>
+  <span class="percent">15.48%</span>
 </li>
 <li style="animation-delay: 600ms;">
   <svg 
@@ -276,7 +276,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">GDScript</span>
-  <span class="percent">9.84%</span>
+  <span class="percent">9.83%</span>
 </li>
 <li style="animation-delay: 900ms;">
   <svg 
